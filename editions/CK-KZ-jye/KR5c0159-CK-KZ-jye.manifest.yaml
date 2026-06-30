@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR5c0159/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5c0159/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 老子說五厨經註
+  date: '2015-08-29 00:48:45.146536'
+  source:
+    repository: kanripo
+    path: KR5c0159
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0159_000-CK-KZ-jye.yaml, hash: 'sha256:55eaec608c71209e1a1b3f8bd42d18311a2d4a082b7fef7aace266fc77d453d2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0159_000-CK-KZ-jye.markers.yaml, hash: 'sha256:ab6a716d311f16be5dd592acfd7bd118a9a38f912959013a9a427ff0455d0783'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0159_CK-KZ-jye_000-h2
+    span:
+    - body
+    - 0
+    - 1332
+  label: 老子說五厨經註¶　　　　　　　@by唐京肅明觀尹愔註
+  type: section
+  level: 1
+hash: sha256:080edf9aa703a9ac49f0e7a6c13f9a3e2b8e95a7ad7ebc28141fe03fa2c64cab

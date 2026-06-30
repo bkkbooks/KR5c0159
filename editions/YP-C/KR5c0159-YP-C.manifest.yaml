@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0159/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5c0159/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 老子說五厨經註
+  date: '2015-08-29 00:48:45.146536'
+  source:
+    repository: kanripo
+    path: KR5c0159
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0159_000-YP-C.yaml, hash: 'sha256:77530db7a469c2c9ee5171e4e6a3677ee52bde1d918a601800694c13fd728c3b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0159_000-YP-C.markers.yaml, hash: 'sha256:e7823049b98491459be80d488f8cb4872abec165c844264fd9842691d3d2d8d1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0159_YP-C_06weiji-01-0048a
+    span:
+    - body
+    - 0
+    - 1340
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:d8238ca18bb49eff30d86d8ffc0b4be790a7f5337bd1434074acb040af9f27b4
